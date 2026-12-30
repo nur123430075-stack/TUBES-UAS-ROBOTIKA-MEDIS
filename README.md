@@ -13,10 +13,10 @@ Sistem simulasi robot patroli pengawas dan keamanan koridor rumah sakit berbasis
 
 | No | Nama Lengkap | NIM | Peran |
 | :- | :----------- | :-- | :---- |
-| 1 | Nur Halimah | 123430075 | Ketua Kelompok, Manajemen Repository GitHub, Perancangan & Implementasi `pos_keamanan_node` (Kontrol & Publisher) |
-| 2 | Riya Dwi Sioni | 123430036 | Perancangan & Implementasi `patroli_node` (Logika Navigasi & Visualisasi) |
-| 3 | Triya Wulandari | 123430024 | Perancangan & Implementasi `log_keamanan_node` (Monitor & Dokumentasi) |
-| 4 | Ulfah Zakiyah Saadah | 123430057 | Pengujian Sistem, Analisis Kendala & Dokumentasi GitHub |
+| 1 | Nur Halimah | 123430075 | **Ketua Kelompok & Perancangan Sistem ROS 2:** Instalasi & konfigurasi environment ROS 2 (`pixi`), perancangan arsitektur sistem, pembuatan seluruh node (`pos_keamanan_node`, `patroli_node`, `log_keamanan_node`), visualisasi Tkinter, serta pengujian sistem hingga berjalan penuh |
+| 2 | Riya Dwi Sioni | 123430036 | **Dokumentasi GitHub:** Penyusunan deskripsi sistem, arsitektur komunikasi, dan perapihan README.md |
+| 3 | Triya Wulandari | 123430024 | **Dokumentasi GitHub:** Pengumpulan, penataan aset *screenshot* pengujian (`docs/`), dan dokumentasi hasil log |
+| 4 | Ulfah Zakiyah Saadah | 123430057 | **Dokumentasi GitHub:** Penyusunan analisis kendala & solusi, kesimpulan, saran, dan referensi pada README.md |
 
 ---
 
